@@ -34,13 +34,34 @@ function init() {
 	document.body.appendChild(renderer.domElement)
 
 	//WE WILL ADD ANY AND ALL 3D MESHES TO OUR GLOBAL MESHES OBJECT HERE
-	meshes.sphere = addSphereMeshes({ xPos: 0, color: 0xff0000 })
-	meshes.sphere2 = addSphereMeshes({ xPos: -2, color: 0x0000ff })
-	meshes.sphere3 = addSphereMeshes({ xPos: 2, color: 0xff0000 })
-	meshes.sphere4 = addSphereMeshes({ xPos: -4, color: 0xff00ff })
-	meshes.sphere5 = addSphereMeshes({ xPos: 4, color: 0xff00ff })
-	meshes.sphere6 = addSphereMeshes({ xPos: -6, color: 0x0000ff })
-	meshes.sphere7 = addSphereMeshes({ xPos: 6, color: 0x0000ff })
+	meshes.sphere = addSphereMeshes({
+		xPos: 0,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
+	meshes.sphere2 = addSphereMeshes({
+		xPos: -2,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
+	meshes.sphere3 = addSphereMeshes({
+		xPos: 2,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
+	meshes.sphere4 = addSphereMeshes({
+		xPos: -4,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
+	meshes.sphere5 = addSphereMeshes({
+		xPos: 4,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
+	meshes.sphere6 = addSphereMeshes({
+		xPos: -6,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
+	meshes.sphere7 = addSphereMeshes({
+		xPos: 6,
+		color: new THREE.Color(Math.random(), Math.random(), Math.random()),
+	})
 
 	//HERE WE'LL ADD EACH OBJECT TO OUR SCENE AS WELL
 	scene.add(meshes.sphere)
